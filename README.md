@@ -28,10 +28,10 @@
 
 ## 🛠️ Tech Stack
 
-**Frontend:** Next.js · React · TypeScript · Tailwind CSS
-**Backend:** Node.js · Express · PostgreSQL · Redis · BullMQ
-**AI/LLM:** OpenAI API · LangChain · LangGraph · pgvector · Langfuse
-**Cloud & DevOps:** AWS · Docker · CI/CD · GitHub Actions
+**Frontend:** Next.js · React · TypeScript · Tailwind CSS <br>
+**Backend:** Node.js · Express · PostgreSQL · Redis · BullMQ <br>
+**AI/LLM:** OpenAI API · LangChain · LangGraph · pgvector · Langfuse <br>
+**Cloud & DevOps:** AWS · Docker · CI/CD · GitHub Actions <br>
 **Testing:** Vitest · Playwright
 
 ---
