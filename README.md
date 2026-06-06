@@ -54,10 +54,6 @@ HOW TO USE THIS FILE:
 
 ---
 
-<p align="center">
-  <i>The gap between 6 LPA and 24 LPA is what you built when nobody was watching.</i>
-</p>
-
 
 <!-- ============================================================ -->
 <!-- PHASE 2 VERSION — switch to this after Month 5              -->
